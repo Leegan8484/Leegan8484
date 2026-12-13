@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  <a href="https://leegan-portfolio.vercel.app/"> 🌐 Portfolio </a>
+</p>
+
+<p align="center">
   <a href="https://linkedin.com/in/leegan-s-4a261632a">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
